@@ -9,6 +9,7 @@
 |---|---|---|
 | `docs/tas/` | Case การบันทึกบัญชี ทำอย่างไร? ให้ถูกต้องตามมาตรฐานการบัญชี (TAS 2 · 16 · 23 · 36) | https://drvitpd.github.io/accounting-cases/tas/ |
 | `docs/newfs/` | งบการเงินรูปแบบใหม่ ผลกระทบต่อผู้จัดทำงบการเงิน (TAS 1 · รายการย่อ 2566 · TFRS for NPAEs · ผู้ทำบัญชี 2568) | https://drvitpd.github.io/accounting-cases/newfs/ |
+| `docs/tfrs18/` | TFRS 18 แทน TAS 1: การแสดงรายการและการเปิดเผยข้อมูลในงบการเงิน (TFRS 18 · TAS 7 ที่แก้ไข) | https://drvitpd.github.io/accounting-cases/tfrs18/ |
 
 ## กติกา
 - หนึ่งหลักสูตรต่อหนึ่งโฟลเดอร์ใต้ `docs/` ชื่อภาษาอังกฤษตัวเล็ก ตั้งแล้วห้ามเปลี่ยน เพราะอยู่ใน QR ที่พิมพ์แล้ว
